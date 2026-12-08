@@ -1,6 +1,6 @@
 {
-  "name": "Service Package Invoice Studio",
-  "short_name": "Invoice Studio",
+  "name": "invopack",
+  "short_name": "invopack",
   "id": "./",
   "description": "Create, customize, and print professional engineering service invoices, even when offline.",
   "lang": "en",
@@ -14,15 +14,22 @@
   "theme_color": "#0A2568",
   "icons": [
     {
-      "src": "data:image/png;base64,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",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A2568'/%3E%3Crect x='14' y='10' width='36' height='44' rx='3' fill='%23FFFFFF'/%3E%3Crect x='14' y='10' width='36' height='9' rx='2' fill='%231D63D6'/%3E%3Cpath d='M20 26h24M20 33h24M20 40h15' stroke='%230A2568' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='46' cy='46' r='10' fill='%231D63D6' stroke='%23FFFFFF' stroke-width='2'/%3E%3Cpath d='M42 46l3 3 5-6' fill='none' stroke='%23FFFFFF' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E",
-      "sizes": "any",
-      "type": "image/svg+xml"
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

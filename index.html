@@ -5,33 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="Invoice Studio" />
-  <meta name="application-name" content="Service Package Invoice Studio" />
+  <meta name="apple-mobile-web-app-title" content="invopack" />
+  <meta name="application-name" content="invopack" />
   <meta name="theme-color" id="metaThemeColor" content="#0A2568" />
-  <title>Service Package Invoice Studio</title>
+  <title>invopack</title>
 
-  <!-- Web Favicon (Scalable SVG - auto-tints with logo theme) -->
-  <link
-    id="dynamicFavicon"
-    rel="icon"
-    type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A2568'/%3E%3Crect x='14' y='10' width='36' height='44' rx='3' fill='%23FFFFFF'/%3E%3Crect x='14' y='10' width='36' height='9' rx='2' fill='%231D63D6'/%3E%3Cpath d='M20 26h24M20 33h24M20 40h15' stroke='%230A2568' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='46' cy='46' r='10' fill='%231D63D6' stroke='%23FFFFFF' stroke-width='2'/%3E%3Cpath d='M42 46l3 3 5-6' fill='none' stroke='%23FFFFFF' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
-  />
-
-  <!-- Web Fallback PNG Favicon (32x32) -->
-  <link
-    rel="icon"
-    type="image/png"
-    sizes="32x32"
-    href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABMUlEQVRYw2PkUs1gwAP+M1APMGITZKGxpbjMhTuGiU6W43QM0wBYjmIf0wBZDncECz5ZYbs8qtn09tAkrOJMDAMMmAYw+AdPCAwowJsIH83RpJpF3GpkOAChOZNsi7/emk5ZFFBiOTH6mSj1AaX6WahhCM0S4WgaGE0DMCCXcp1sCwgVZky0tJwY/UyU+oBS/YzAVvF/WsY9KARgjsCWI1holbiQgx7GBnkI3RE0r44lhVgYuuIlGWRF2MjPBeT4XlGcjaE5SoKBk52J4e+//wwvP/wCi6OHAhOuHgulCe/+y18MM3a8ZVAUY2WYtPk1w68/EHH0KGChRTEMS7zHbn5lMCm5jTeeGaF9Q6o3TGGOIJQLGJE6pzRpHWNL+cj2M6L1junZRGfElg0Z6Wk5CAAASeZtIlm3XmwAAAAASUVORK5CYII="
-  />
-
-  <!-- iOS Safari Home Screen Icon (180x180 PNG) -->
-  <link
-    rel="apple-touch-icon"
-    sizes="180x180"
-    href="data:image/png;base64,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"
-  />
+  <link id="dynamicFavicon" rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
 
   <!-- PWA Manifest for GitHub Pages (Relative Path) -->
   <link rel="manifest" href="./manifest.webmanifest" />
@@ -589,7 +570,7 @@
         <path d="M43.5 48l3 3 6-6.5" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
       <div>
-        <div class="app-title">Service Package Invoice Studio</div>
+        <div class="app-title">invopack</div>
         <div class="app-sub" id="headerSummary">Loading...</div>
       </div>
     </div>
@@ -1160,8 +1141,8 @@
       // Dynamically re-tint the browser tab SVG favicon to match logo theme
       const p = encodeURIComponent(state.theme.primary);
       const s = encodeURIComponent(state.theme.secondary);
-      const svgIcon = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='${p}'/%3E%3Crect x='14' y='10' width='36' height='44' rx='3' fill='%23FFFFFF'/%3E%3Crect x='14' y='10' width='36' height='9' rx='2' fill='${s}'/%3E%3Cpath d='M20 26h24M20 33h24M20 40h15' stroke='${p}' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='46' cy='46' r='10' fill='${s}' stroke='%23FFFFFF' stroke-width='2'/%3E%3Cpath d='M42 46l3 3 5-6' fill='none' stroke='%23FFFFFF' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E`;
-      document.getElementById("dynamicFavicon").setAttribute("href", svgIcon);
+      const svgIcon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="${state.theme.primary}"/><path d="M122 78h196l78 78v278H122z" fill="#fff"/><path d="M318 78v78h78" fill="${state.theme.tint}"/><path d="M162 210h194M162 258h142M162 306h118" fill="none" stroke="${state.theme.primary}" stroke-width="20" stroke-linecap="round"/><circle cx="358" cy="362" r="82" fill="${state.theme.secondary}" stroke="#fff" stroke-width="14"/><path d="m318 350 40-23 40 23-40 23zM318 350v45l40 23v-45M398 350v45l-40 23" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+      document.getElementById("dynamicFavicon").setAttribute("href", `data:image/svg+xml,${encodeURIComponent(svgIcon)}`);
     }
 
     function updateTheme(key, val) {
@@ -1905,7 +1886,7 @@
 
     function exportBackup() {
       const payload = {
-        format: "service-package-invoice-studio",
+        format: "invopack",
         version: 1,
         exportedAt: new Date().toISOString(),
         activeInvoiceId,
@@ -1916,7 +1897,7 @@
       const url = URL.createObjectURL(blob);
       const link = document.createElement("a");
       link.href = url;
-      link.download = `invoice-studio-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      link.download = `invopack-backup-${new Date().toISOString().slice(0, 10)}.json`;
       link.click();
       URL.revokeObjectURL(url);
     }
@@ -1924,10 +1905,10 @@
     async function restoreBackup(file) {
       try {
         const backup = JSON.parse(await file.text());
-        if (backup.format !== "service-package-invoice-studio" || backup.version !== 1 ||
+        if (!["invopack", "service-package-invoice-studio"].includes(backup.format) || backup.version !== 1 ||
             !Array.isArray(backup.invoices) || !backup.invoices.length || backup.invoices.length > 1000 ||
             backup.invoices.some(x => !x || typeof x.id !== "string" || !x.data || typeof x.data !== "object" || Array.isArray(x.data))) {
-          throw new Error("This file is not a supported Invoice Studio backup.");
+          throw new Error("This file is not a supported invopack backup.");
         }
         if (!confirm(`Restore ${backup.invoices.length} invoice(s)? This replaces the invoice library currently saved on this device.`)) return;
 
